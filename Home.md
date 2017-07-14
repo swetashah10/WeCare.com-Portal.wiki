@@ -15,11 +15,4 @@ Please find the work on the class diagrams and UML design here:
 Please find the source code of the project done for Python Programming course, under the guidance of Prof. Srinivasan Mandayam here:
 [Link to Github - personal](https://github.com/swetashah10/WeCare.com-Portal)
 
-## PROCESS FLOW
-
-1. Please run this application as a python project in IDLE, as it has been tested to work in IDLE. To run the program, open WeCare.com_project.py in IDLE and “Run Module”. 
-
-Also make sure that the files, CaregiverObjects.p and ElderlyObjects.p are placed in the same location as .py file. The .p files should be placed in any location that is on the path browser of IDLE. Also, please copy and paste the CaregiverObjects_Backup.p and ElderlyObjects_Backup.p files, and rename them to remove the word _Backup from file name. This will ensure that sample data (Elderly and Caregiver objects – 2 each) is loaded into the system when you run program*. 
-
-*If you skip this step, no impact will be there on the program execution. You can register the caregivers and elderly yourself using options 1 and 2. 
 
